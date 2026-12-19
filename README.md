@@ -1,18 +1,9 @@
 # 学生日程协调器
 # Student Calendar Coordinator
 
-![Status](https://img.shields.io/badge/status-workflow%20specification-2f81f7)
-![Approach](https://img.shields.io/badge/approach-human--in--the--loop-8957e5)
-![Language](https://img.shields.io/badge/docs-bilingual-d8aa56)
-![License](https://img.shields.io/badge/license-MIT-3fb950)
+周二的课挪到周四，课表还没改，同一封邮件又转发了一次。该改哪条日程，今天还要不要准备讲义？[用一个虚构的教学周走一遍](examples/one-week.md)。
 
-这是一个无需编程、保留人工确认环节的学生信息协调工作流，用于整合学校邮件、Blackboard 日历订阅、正式课表、Outlook Calendar 与任务管理器，同时避免机械复制、重复事项和未经验证的自动写入。
-
-This is a no-code, human-in-the-loop workflow for coordinating institutional email, Blackboard calendar feeds, formal timetables, Outlook Calendar, and task managers while avoiding blind duplication, stale records, and unverified automated writes.
-
-> **核心思想：** 每个来源都是关于同一现实事项的证据，而不是“再创建一条日程”的命令。
->
-> **Core idea:** Every source is evidence about an underlying real-world item, not an instruction to create another calendar entry.
+Tuesday’s class moves to Thursday. The timetable is stale and a forwarded email repeats the change. Which event moves, and do you need the slides today? [Work through one fictional week](examples/one-week.md).
 
 [架构规则](docs/architecture.md) · [工作流图](docs/flowchart.md) · [配置教程](docs/setup.md) · [生产验收](docs/operational-validation.md) · [协调提示词](prompts/calendar-coordinator-template.md) · [个人主页](https://garry-tang-274.github.io)
 

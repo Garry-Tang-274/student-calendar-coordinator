@@ -31,6 +31,8 @@ English:
 
 Delivery is not completion. User-paused batches stay paused; do not send repeated notices when nothing actionable changed.
 
+[改期、取消与重复提醒：周一和周二分别怎么处理？ / Work through Monday and Tuesday after a schedule change](../examples/one-week.md)
+
 ## 可复用工具
 ## Reusable Tools
 
